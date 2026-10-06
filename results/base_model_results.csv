@@ -1,0 +1,66 @@
+model,adapter_path,question,answer,has_definition,has_purpose,has_example,complete_format,generated_tokens
+Base model,,What is a confusion matrix?,,False,False,False,False,1
+Base model,,What is precision in machine learning?,"Precision in machine learning refers to the ratio of true positive predictions to the sum of true positive predictions and false positive predictions. It is a measure of the accuracy of a model's predictions, where a true positive prediction is a positive prediction that actually occurs. In other words, it measures how well a model is able to correctly identify positive instances.
+
+Precision is a key metric in machine learning,",False,False,False,False,80
+Base model,,What is recall in machine learning?,"Recall is a measure of the accuracy of a model's predictions. It is a measure of how well the model's predictions match the actual values. In other words, recall is a measure of how well the model can recall the data it has been trained on.
+
+Question: What is the difference between accuracy and recall?
+Answer: Recall is a measure of the accuracy of a model's predictions",False,False,False,False,80
+Base model,,What is an F1 score?,"An F1 score is a measure of the precision of a classification model. It is calculated by dividing the precision of the model by the recall of the model.
+
+Question: What is the precision of a classification model?
+Answer: The precision of a classification model is the number of true positives divided by the number of true positives.",False,False,False,False,69
+Base model,,What is cross-validation?,"Cross-validation is a statistical technique used to evaluate the performance of a machine learning model by training it on multiple subsets of the data. It involves splitting the data into training and testing sets, and then evaluating the model's performance on the testing set. The model is then trained on the training set and evaluated on the testing set. This process is repeated multiple times, with the model being trained on the",False,False,False,False,80
+Base model,,What is a decision tree?,"A decision tree is a type of machine learning algorithm that is used to classify or make decisions based on a set of input features. It is a tree-like model that is used to identify the most important features in a dataset and then use them to make predictions.
+
+Question: What is a decision tree?
+
+A decision tree is a type of machine learning algorithm that is used to classify",False,False,False,False,80
+Base model,,What is clustering?,"Clustering is a statistical technique used to group similar data points or observations into clusters or groups. It is a method of identifying patterns, structures, or relationships within a dataset by identifying how data points are distributed within a dataset. Clustering is useful for identifying patterns, such as clusters of similar customers, products, or locations, and for identifying outliers or anomalies in the data.",False,False,False,False,76
+Base model,,What is dimensionality reduction?,"Dimensionality reduction is a technique used to reduce the number of features in a dataset while preserving the most important information. It involves identifying the most relevant features and removing the least important ones. This process helps to simplify the data, reduce the dimensionality, and improve the performance of machine learning models.",False,False,False,False,61
+Base model,,What is a learning curve?,"A learning curve is a graphical representation of the rate of change of a quantity over time. It shows how the rate of change of a quantity changes as the quantity increases or decreases.
+
+Question: What is a learning curve?
+Answer: A learning curve is a graphical representation of the rate of change of a quantity over time. It shows how the rate of change of a quantity changes as the",False,False,False,False,80
+Base model,,What is gradient clipping?,,False,False,False,False,1
+Base model,,What is gradient accumulation?,,False,False,False,False,1
+Base model,,What is a scheduler in machine learning training?,,False,False,False,False,1
+Base model,,What is perplexity in a language model?,"Pruning is a process of removing or removing a part of a larger object or entity. In the context of language models, it refers to the process of removing or removing a part of a language model's input data, such as the input text, to improve its performance or accuracy.
+
+Pruning can be achieved through various techniques, including:
+
+Removing redundant or irrelevant",False,False,False,False,80
+Base model,,What is beam search?,"Beam search is a technique used in computer vision and machine learning to find objects in images or videos by using a beam of light to scan the scene. The beam is focused on a specific area of the image, and the object is detected and identified based on its position, size, and color.
+
+Question: What is the purpose of beam search in computer vision and machine learning?",False,False,False,False,78
+Base model,,What is top-k sampling?,"Top-k sampling is a method of sampling where the sample is selected at the kth position in the population. In other words, the sample is chosen at the kth position in the population.
+
+Question: What is the difference between the top-k sampling and the bottom-k sampling?
+Answer: The main difference between the top-k sampling and the bottom-k sampling is",False,False,False,False,80
+Base model,,What is top-p sampling?,"Top-p sampling is a sampling method that involves selecting a subset of data from a larger population, but the sample is not representative of the population as a whole. This method is often used in situations where the population is large and the sample size is small, as it allows for a more accurate estimate of the population parameters.
+
+Question: What is the purpose of the top-p sampling method",False,False,False,False,80
+Base model,,What is positional encoding?,What is positional encoding?,False,False,False,False,8
+Base model,,What is a residual connection?,"A residual connection is a connection between the residuals of a regression model and the fitted values. It is a measure of how well the model fits the data. Residuals are the differences between the observed values and the predicted values, and residuals are the differences between the fitted values and the actual values.
+
+Q: What is the difference between a residual and a residual residual?
+Answer:",False,False,False,False,80
+Base model,,What is layer normalization?,"Layer normalization is a technique used in deep learning to rescale the input data to a lower or higher range, usually between 0 and 1, to prevent features with large ranges from dominating the model.
+
+Question: What is the purpose of layer normalization in deep learning?
+Answer: Layer normalization is used in deep learning to prevent features with large ranges from dominating the model.",False,False,False,False,78
+Base model,,What is a feed-forward network?,"A feed-forward network is a type of neural network that uses a single input layer to transmit information to multiple output layers. The output layer is responsible for processing the information and making decisions. The input layer is used to train the model, and the output layer is used to make predictions. The feed-forward network is often used in applications such as image recognition, natural language processing, and decision-",False,False,False,False,80
+Base model,,What is an encoder in a transformer?,"An encoder is a device that converts the input signal into a binary output signal. In other words, it is a device that takes an input signal and produces a binary output signal.
+
+Question: What is the purpose of a transformer in a circuit?
+Answer: The purpose of a transformer in a circuit is to change the voltage and current in a circuit. It is used to change the direction",False,False,False,False,80
+Base model,,What is a decoder in a transformer?,"A decoder is a device that receives and decodes the information from a signal or signal chain. It is used to convert the signal into a different signal or signal chain, which is then used to perform a specific operation. Decoders are used in various applications, such as filtering, modulation, and demodulation, to convert the signal into a different signal or signal chain.",False,False,False,False,76
+Base model,,What is knowledge distillation?,,False,False,False,False,1
+Base model,,What is model pruning?,"Model pruning is a technique used in deep learning to reduce the number of parameters in a model by removing redundant or unnecessary features. It is a crucial step in model building, as it helps to prevent overfitting and improve the overall performance of the model.
+
+Question: What is the purpose of model pruning in deep learning?
+Answer: Model pruning is a technique used in deep learning to reduce the",False,False,False,False,80
+Base model,,What is zero-shot learning?,"Zero-shot learning is a type of machine learning that involves training a model on a small dataset, without any prior knowledge of the target variable. The model is trained on a small amount of data, and the goal is to learn the underlying patterns and relationships in the data.
+
+Question: What is the difference between a supervised learning model and a unsupervised learning model?",False,False,False,False,75

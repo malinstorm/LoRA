@@ -1,0 +1,7 @@
+model,adapter_path,questions,definition_count,purpose_count,example_count,complete_format_count,definition_rate_percent,purpose_rate_percent,example_rate_percent,complete_format_rate_percent,average_generated_tokens
+QV r8,models/lora_qv_r8,25,25,25,25,25,100.0,100.0,100.0,100.0,56.52
+QKVO r8,models/lora_qkvo_r8,25,25,25,25,25,100.0,100.0,100.0,100.0,57.2
+QKVO r16,models/lora_qkvo_r16,25,25,25,25,25,100.0,100.0,100.0,100.0,55.84
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,25,25,25,25,25,100.0,100.0,100.0,100.0,57.76
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,25,25,25,25,25,100.0,100.0,100.0,100.0,58.4
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,25,25,25,25,25,100.0,100.0,100.0,100.0,59.8

@@ -1,0 +1,451 @@
+model,adapter_path,question,answer,has_definition,has_purpose,has_example,complete_format,generated_tokens
+QV r8,models/lora_qv_r8,What is a confusion matrix?,"DEFINITION: A confusion matrix is a matrix used to evaluate the performance of a classification model.
+PURPOSE: Represent the true and predicted values of a class.
+EXAMPLE: A confusion matrix can be used to evaluate the performance of a classification model.",True,True,True,True,55
+QV r8,models/lora_qv_r8,What is precision in machine learning?,"DEFINITION: Precision measures the proportion of correctly predicted instances among all instances.
+PURPOSE: Determine the percentage of instances predicted correctly.
+EXAMPLE: Precision can be used to evaluate the performance of a model.",True,True,True,True,46
+QV r8,models/lora_qv_r8,What is recall in machine learning?,"DEFINITION: Recall is a measure of how well a model can recall a specific instance.
+PURPOSE: Determine how well a model can recall a specific instance.
+EXAMPLE: Recall is used in a classification model to determine how well a model can recall a specific instance.",True,True,True,True,59
+QV r8,models/lora_qv_r8,What is an F1 score?,"DEFINITION: An F1 score is a measure of the precision of a binary classification model.
+PURPOSE: Calculate the precision of a binary classification model.
+EXAMPLE: A binary classification model with a precision of 0.7 will have a F1 score of 0.6.",True,True,True,True,63
+QV r8,models/lora_qv_r8,What is cross-validation?,"DEFINITION: Cross-validation is a statistical technique for evaluating the performance of a model on unseen data.
+PURPOSE: Provide a set of training and testing examples to train a model.
+EXAMPLE: Cross-validation can be used to evaluate the performance of a regression model on a test dataset.",True,True,True,True,64
+QV r8,models/lora_qv_r8,What is a decision tree?,"DEFINITION: A decision tree is a type of supervised learning algorithm that uses a set of binary decision rules to make predictions.
+PURPOSE: Learn a set of rules that can be applied to a set of input data.
+EXAMPLE: A decision tree can learn complex patterns in a dataset.",True,True,True,True,63
+QV r8,models/lora_qv_r8,What is clustering?,"DEFINITION: Clustering is a method for grouping data points into clusters.
+PURPOSE: Identify patterns or structures within a dataset.
+EXAMPLE: Clustering can group customers based on their purchase history.",True,True,True,True,45
+QV r8,models/lora_qv_r8,What is dimensionality reduction?,"DEFINITION: Dimensionality reduction is the process of reducing a set of data to a smaller set of features.
+PURPOSE: Reduce the number of features in a dataset.
+EXAMPLE: PCA reduces the number of features in a dataset to 1.",True,True,True,True,56
+QV r8,models/lora_qv_r8,What is a learning curve?,"DEFINITION: A learning curve is a graphical representation of a model's performance over time.
+PURPOSE: Show how a model's predictions change as it learns from data.
+EXAMPLE: A model can learn to recognize patterns in images over time.",True,True,True,True,54
+QV r8,models/lora_qv_r8,What is gradient clipping?,"DEFINITION: Gradient clipping is a technique to reduce the magnitude of a gradient.
+PURPOSE: Reduce the magnitude of a gradient to prevent divergence.
+EXAMPLE: A gradient clipping algorithm can be used to reduce the magnitude of a gradient in a neural network.",True,True,True,True,56
+QV r8,models/lora_qv_r8,What is gradient accumulation?,"DEFINITION: Gradient accumulation is a process of updating a model's parameters based on the gradients computed during training.
+PURPOSE: Calculate the gradient of a loss function with respect to a model's parameters.
+EXAMPLE: A model can be trained with a gradient that converges to a constant value, allowing it to learn a linear relationship between inputs and outputs.",True,True,True,True,76
+QV r8,models/lora_qv_r8,What is a scheduler in machine learning training?,"DEFINITION: A scheduler is a function that schedules training on a set of training data.
+PURPOSE: Determine the training schedule for a given model.
+EXAMPLE: A scheduler can schedule training on a specific training set.",True,True,True,True,49
+QV r8,models/lora_qv_r8,What is perplexity in a language model?,"DEFINITION: Perplexity is a measure of how well a model can learn from a large dataset.
+PURPOSE: Determine how well a model can generalize from a large training set.
+EXAMPLE: A model with a high perplexity may not be able to learn from a large training set.",True,True,True,True,64
+QV r8,models/lora_qv_r8,What is beam search?,"DEFINITION: Beam search is a search algorithm that searches a set of objects in a single pass.
+PURPOSE: Find the first object in a search space.
+EXAMPLE: A beam search can find the first object in a list of objects.",True,True,True,True,54
+QV r8,models/lora_qv_r8,What is top-k sampling?,"DEFINITION: Top-k sampling is a technique for selecting k most frequent elements from a dataset.
+PURPOSE: Select k most frequent elements from a dataset.
+EXAMPLE: A top-k sampling algorithm can select the most frequent word in a text document.",True,True,True,True,57
+QV r8,models/lora_qv_r8,What is top-p sampling?,"DEFINITION: Top-p sampling is a sampling method that selects the most frequent value in a dataset.
+PURPOSE: Determine the most common value in a dataset.
+EXAMPLE: Top-p sampling can be used to identify the most common score in a training dataset.",True,True,True,True,59
+QV r8,models/lora_qv_r8,What is positional encoding?,"DEFINITION: Positional encoding is a type of encoding that maps a single value to a set of values.
+PURPOSE: Represent a single value as a set of values.
+EXAMPLE: Positional encoding can represent a single word as a set of words.",True,True,True,True,57
+QV r8,models/lora_qv_r8,What is a residual connection?,"DEFINITION: A residual connection is a value that is added to the output of a neural network to evaluate its performance.
+PURPOSE: Measure the difference between the predicted output and the actual value.
+EXAMPLE: A residual connection can be used to evaluate the performance of a neural network.",True,True,True,True,62
+QV r8,models/lora_qv_r8,What is layer normalization?,"DEFINITION: Layer normalization is a technique to rescale the output of a neural network.
+PURPOSE: Normalize the output of a neural network to a common range.
+EXAMPLE: Normalizing the output of a neural network can help prevent overfitting.",True,True,True,True,56
+QV r8,models/lora_qv_r8,What is a feed-forward network?,"DEFINITION: A feed-forward network processes a sequence of input data.
+PURPOSE: Process a sequence of input data and return a single output value.
+EXAMPLE: A feed-forward network can process a sequence of images.",True,True,True,True,51
+QV r8,models/lora_qv_r8,What is an encoder in a transformer?,"DEFINITION: An encoder is a set of hidden states that are used to process input data.
+PURPOSE: Represent the input data as a sequence of hidden states.
+EXAMPLE: An encoder can represent the input data as a sequence of hidden states.",True,True,True,True,55
+QV r8,models/lora_qv_r8,What is a decoder in a transformer?,"DEFINITION: A decoder is a layer that receives the entire input sequence and returns the output.
+PURPOSE: Determine the next state in a sequential process.
+EXAMPLE: A decoder can determine the next state in a sequential process.",True,True,True,True,51
+QV r8,models/lora_qv_r8,What is knowledge distillation?,"DEFINITION: Knowledge distillation is a process of evaluating a set of predictions based on a set of inputs.
+PURPOSE: Determine the most likely output based on the training data.
+EXAMPLE: A model may use knowledge distillation to determine the most likely output for a given input.",True,True,True,True,60
+QV r8,models/lora_qv_r8,What is model pruning?,"DEFINITION: Model pruning is a process of removing unnecessary features from a model.
+PURPOSE: Reduce the number of parameters and improve model performance.
+EXAMPLE: A model pruning process can remove redundant features to improve its accuracy.",True,True,True,True,50
+QV r8,models/lora_qv_r8,What is zero-shot learning?,"DEFINITION: Zero-shot learning is a type of learning that only makes a single decision.
+PURPOSE: Explain how a single decision can be made.
+EXAMPLE: A single decision can be made to stop the learning process.",True,True,True,True,51
+QKVO r8,models/lora_qkvo_r8,What is a confusion matrix?,"DEFINITION: A confusion matrix is a table that summarizes the performance of a classification model.
+PURPOSE: Represent the training data as a set of possible outcomes.
+EXAMPLE: A confusion matrix can be used to evaluate a classification model's performance on a set of test data.",True,True,True,True,60
+QKVO r8,models/lora_qkvo_r8,What is precision in machine learning?,"DEFINITION: Precision measures the average difference between predicted and actual class labels.
+PURPOSE: Quantify the accuracy of a classification model.
+EXAMPLE: A model with a high precision may perform better than one with a low precision.",True,True,True,True,51
+QKVO r8,models/lora_qkvo_r8,What is recall in machine learning?,"DEFINITION: Recall is a measure of how well a model can recall a specific instance.
+PURPOSE: Evaluate a model's ability to recall a specific instance.
+EXAMPLE: A model can recall a specific instance of a class.",True,True,True,True,51
+QKVO r8,models/lora_qkvo_r8,What is an F1 score?,"DEFINITION: An F1 score is a measure of how well a model generalizes to new data.
+PURPOSE: Evaluate a model's ability to generalize to unseen data.
+EXAMPLE: A model with a high F1 score can outperform a naive approach.",True,True,True,True,58
+QKVO r8,models/lora_qkvo_r8,What is cross-validation?,"DEFINITION: Cross-validation is a statistical technique used to evaluate the performance of a machine learning model on unseen data.
+PURPOSE: Compare the performance of multiple models on a single training set.
+EXAMPLE: A classification model trained on multiple training sets can be evaluated on a single test set.",True,True,True,True,64
+QKVO r8,models/lora_qkvo_r8,What is a decision tree?,"DEFINITION: A decision tree is a type of supervised learning algorithm that learns from a training dataset.
+PURPOSE: Identify patterns and make predictions.
+EXAMPLE: A decision tree can learn from a training dataset to predict a class label.",True,True,True,True,52
+QKVO r8,models/lora_qkvo_r8,What is clustering?,"DEFINITION: Clustering is a method for grouping data points into clusters.
+PURPOSE: Identify patterns and structures within a dataset.
+EXAMPLE: Clustering can group customers based on their purchase history.",True,True,True,True,45
+QKVO r8,models/lora_qkvo_r8,What is dimensionality reduction?,"DEFINITION: Dimensionality reduction is a process of reducing the number of features in a model.
+PURPOSE: Reduce the number of parameters in a model.
+EXAMPLE: A neural network can be trained to recognize images with fewer features than a single image.",True,True,True,True,57
+QKVO r8,models/lora_qkvo_r8,What is a learning curve?,"DEFINITION: A learning curve is a graphical representation of a model's performance over time.
+PURPOSE: Show how a model's predictions change as it learns from data.
+EXAMPLE: A model can learn to recognize patterns in images over time.",True,True,True,True,54
+QKVO r8,models/lora_qkvo_r8,What is gradient clipping?,"DEFINITION: Gradient clipping is a technique to reduce the magnitude of a loss function by applying a small hyperparameter.
+PURPOSE: Reduce the magnitude of a loss function by applying a small hyperparameter.
+EXAMPLE: A small hyperparameter can be used to reduce the magnitude of a loss function.",True,True,True,True,64
+QKVO r8,models/lora_qkvo_r8,What is gradient accumulation?,"DEFINITION: Gradient accumulation is a process that computes the gradient of a function.
+PURPOSE: Calculate the change in the output of a function as the input changes.
+EXAMPLE: Gradient accumulation can be used to update the parameters of a neural network.",True,True,True,True,55
+QKVO r8,models/lora_qkvo_r8,What is a scheduler in machine learning training?,"DEFINITION: A scheduler is a function that schedules training on a set of parameters.
+PURPOSE: Determine the optimal training schedule.
+EXAMPLE: A scheduler can schedule training on a set of parameters that are not always available.",True,True,True,True,50
+QKVO r8,models/lora_qkvo_r8,What is perplexity in a language model?,"DEFINITION: Perplexity is a measure of how well a model can learn from examples.
+PURPOSE: Determine how well a model can generalize from training data.
+EXAMPLE: A model with a high perplexity can learn from a large amount of training data.",True,True,True,True,59
+QKVO r8,models/lora_qkvo_r8,What is beam search?,"DEFINITION: Beam search is a type of search algorithm that searches a large dataset in parallel.
+PURPOSE: Find the most relevant information in a large dataset.
+EXAMPLE: A beam search algorithm can find the most relevant information in a large text corpus.",True,True,True,True,56
+QKVO r8,models/lora_qkvo_r8,What is top-k sampling?,"DEFINITION: Top-k sampling is a technique used to select a subset of k most frequent values from a dataset.
+PURPOSE: Select a subset of k most frequent values from a dataset.
+EXAMPLE: A top-k sampling approach can be used to select the most common words from a text corpus.",True,True,True,True,67
+QKVO r8,models/lora_qkvo_r8,What is top-p sampling?,"DEFINITION: Top-p sampling is a sampling method that selects the top 10% of the data.
+PURPOSE: Select the most relevant or important information.
+EXAMPLE: A top-p sampling method might select the most recent data from a database.",True,True,True,True,58
+QKVO r8,models/lora_qkvo_r8,What is positional encoding?,"DEFINITION: Positional encoding is a type of encoding that maps a sequence of tokens to a single value.
+PURPOSE: Represent a sequence of tokens as a single value.
+EXAMPLE: Positional encoding can be used to represent a sequence of words as a single word.",True,True,True,True,60
+QKVO r8,models/lora_qkvo_r8,What is a residual connection?,"DEFINITION: A residual connection is a difference between a model's predictions and actual results.
+PURPOSE: Quantify the difference between a model's predictions and actual results.
+EXAMPLE: A model may have a residual of 0.1 when it predicts a 10% increase in a target value.",True,True,True,True,67
+QKVO r8,models/lora_qkvo_r8,What is layer normalization?,"DEFINITION: Layer normalization is a technique to reduce the number of parameters in a neural network.
+PURPOSE: Normalize the weights of a layer to a common range.
+EXAMPLE: Normalizing weights of a neural network can help prevent overfitting.",True,True,True,True,55
+QKVO r8,models/lora_qkvo_r8,What is a feed-forward network?,"DEFINITION: A feed-forward network processes multiple inputs and uses them to make predictions.
+PURPOSE: Represent a sequence of inputs as a single output.
+EXAMPLE: A feed-forward neural network can process multiple images as a single image.",True,True,True,True,54
+QKVO r8,models/lora_qkvo_r8,What is an encoder in a transformer?,"DEFINITION: An encoder is a set of hidden states that maps input sequences to output sequences.
+PURPOSE: Represent the input sequence as a sequence of hidden states.
+EXAMPLE: An encoder can map a sequence of numbers to a sequence of words.",True,True,True,True,55
+QKVO r8,models/lora_qkvo_r8,What is a decoder in a transformer?,"DEFINITION: A decoder is a layer that processes the output of a previous layer.
+PURPOSE: Translate the output of a previous layer into a new state.
+EXAMPLE: A decoder can process the output of a previous layer to update the state.",True,True,True,True,56
+QKVO r8,models/lora_qkvo_r8,What is knowledge distillation?,"DEFINITION: Knowledge distillation is a process that reduces the amount of information learned from a large dataset.
+PURPOSE: Reduce the amount of information learned from a large dataset.
+EXAMPLE: A neural network can be trained to recognize patterns in a large text corpus.",True,True,True,True,57
+QKVO r8,models/lora_qkvo_r8,What is model pruning?,"DEFINITION: Model pruning is a process to remove unnecessary features or parameters from a model.
+PURPOSE: Reduce the training time and improve model performance.
+EXAMPLE: A model pruning process can remove redundant features to improve its performance.",True,True,True,True,51
+QKVO r8,models/lora_qkvo_r8,What is zero-shot learning?,"DEFINITION: Zero-shot learning is a type of learning that allows a model to learn from a small set of examples.
+PURPOSE: Learn from a small set of parameters without being explicitly trained on the entire training data.
+EXAMPLE: A neural network can learn from a small set of images without being explicitly trained on the entire training dataset.",True,True,True,True,74
+QKVO r16,models/lora_qkvo_r16,What is a confusion matrix?,"DEFINITION: A confusion matrix is a table that summarizes the performance of multiple classification models.
+PURPOSE: Represent the performance of multiple classification models as a single metric.
+EXAMPLE: A confusion matrix can be used to compare the performance of multiple classification models.",True,True,True,True,56
+QKVO r16,models/lora_qkvo_r16,What is precision in machine learning?,"DEFINITION: Precision measures how well a model generalizes to new data.
+PURPOSE: Evaluate how well a model generalizes to new data.
+EXAMPLE: A model with high precision may still perform poorly on unseen data.",True,True,True,True,50
+QKVO r16,models/lora_qkvo_r16,What is recall in machine learning?,"DEFINITION: Recall is a measure of how well a model can recall examples.
+PURPOSE: Determine how well a model can recall instances.
+EXAMPLE: A recall of 0.5 means a model can recall 50% of its training examples.",True,True,True,True,57
+QKVO r16,models/lora_qkvo_r16,What is an F1 score?,"DEFINITION: An F1 score is a measure of how well a model generalizes to new data.
+PURPOSE: Quantify the average precision of a classification task.
+EXAMPLE: A model with an F1 score of 0.9 is considered excellent.",True,True,True,True,58
+QKVO r16,models/lora_qkvo_r16,What is cross-validation?,"DEFINITION: Cross-validation is a statistical technique used to evaluate the performance of multiple models on unseen data.
+PURPOSE: Compare the performance of multiple models on a single training dataset.
+EXAMPLE: A classification model can be trained using multiple labeled examples.",True,True,True,True,56
+QKVO r16,models/lora_qkvo_r16,What is a decision tree?,"DEFINITION: A decision tree is a machine learning algorithm that learns from a training dataset.
+PURPOSE: Identify complex patterns and make predictions.
+EXAMPLE: A decision tree can learn from multiple training iterations to identify a specific behavior.",True,True,True,True,51
+QKVO r16,models/lora_qkvo_r16,What is clustering?,"DEFINITION: Clustering is a type of unsupervised machine learning that groups data into clusters based on similarities.
+PURPOSE: Identify patterns and relationships within a dataset.
+EXAMPLE: Clustering can group people into groups based on their age.",True,True,True,True,52
+QKVO r16,models/lora_qkvo_r16,What is dimensionality reduction?,"DEFINITION: Dimensionality reduction is a process of reducing a set of features to a smaller number of vectors.
+PURPOSE: Reduce the number of features in a model while preserving the relationships between them.
+EXAMPLE: PCA reduces the number of features in a dataset while preserving the relationships between them.",True,True,True,True,65
+QKVO r16,models/lora_qkvo_r16,What is a learning curve?,"DEFINITION: A learning curve is a graphical representation of a model's performance over time.
+PURPOSE: Show how a model changes its behavior as it learns from data.
+EXAMPLE: A learning curve can show how a neural network's weights change as it processes input data.",True,True,True,True,60
+QKVO r16,models/lora_qkvo_r16,What is gradient clipping?,"DEFINITION: Gradient clipping is a technique to reduce the magnitude of a gradient.
+PURPOSE: Minimize the magnitude of a gradient.
+EXAMPLE: A gradient clipping technique can be used to reduce the magnitude of a gradient that is used to update a model.",True,True,True,True,57
+QKVO r16,models/lora_qkvo_r16,What is gradient accumulation?,"DEFINITION: Gradient accumulation is a process that computes the gradient of a function.
+PURPOSE: Calculate the change in the output of a function during a computation.
+EXAMPLE: A gradient can be computed during a neural network training.",True,True,True,True,51
+QKVO r16,models/lora_qkvo_r16,What is a scheduler in machine learning training?,"DEFINITION: A scheduler is a program that schedules training actions.
+PURPOSE: Determine the next action to take during training.
+EXAMPLE: A scheduler can schedule training actions during training.",True,True,True,True,42
+QKVO r16,models/lora_qkvo_r16,What is perplexity in a language model?,"DEFINITION: Perplexity is a measure of how well a model can learn from examples.
+PURPOSE: Determine how well a model can generalize from training data.
+EXAMPLE: A model with a high perplexity can learn from a large amount of examples.",True,True,True,True,58
+QKVO r16,models/lora_qkvo_r16,What is beam search?,"DEFINITION: Beam search is a search algorithm that searches a search space in parallel.
+PURPOSE: Find a subset of data from a larger search space.
+EXAMPLE: A beam search algorithm can find a subset of data from a search space that is large and complex.",True,True,True,True,59
+QKVO r16,models/lora_qkvo_r16,What is top-k sampling?,"DEFINITION: Top-k sampling is a technique used to select k most frequent elements from a dataset.
+PURPOSE: Select k most frequent elements from a dataset.
+EXAMPLE: A top-k sampling approach can select the most common word in a text.",True,True,True,True,57
+QKVO r16,models/lora_qkvo_r16,What is top-p sampling?,"DEFINITION: Top-p sampling is a sampling method that selects the most frequent value in a dataset.
+PURPOSE: Select the most common value in a dataset.
+EXAMPLE: Top-p sampling can be used to select the most frequent word in a document.",True,True,True,True,58
+QKVO r16,models/lora_qkvo_r16,What is positional encoding?,"DEFINITION: Positional encoding is a type of encoding that maps a word or token to a list of other words or tokens.
+PURPOSE: Represent a word or token as a list of other words or tokens.
+EXAMPLE: A list of words can be used to represent a word.",True,True,True,True,63
+QKVO r16,models/lora_qkvo_r16,What is a residual connection?,"DEFINITION: A residual connection is a difference between a model's predictions and actual outputs.
+PURPOSE: Measure how well a model fits the training data.
+EXAMPLE: A model with a residual connection can be trained to fit the training data better than one without.",True,True,True,True,58
+QKVO r16,models/lora_qkvo_r16,What is layer normalization?,"DEFINITION: Layer normalization rescales data to a lower range.
+PURPOSE: Normalize data to a lower range to prevent features with large ranges from dominating the model.
+EXAMPLE: Normalization can be used to rescale images before training.",True,True,True,True,54
+QKVO r16,models/lora_qkvo_r16,What is a feed-forward network?,"DEFINITION: A feed-forward network processes multiple inputs and uses them to make predictions.
+PURPOSE: Represent a sequence of inputs and use them to make predictions.
+EXAMPLE: A feed-forward neural network can process multiple images in a single pass.",True,True,True,True,56
+QKVO r16,models/lora_qkvo_r16,What is an encoder in a transformer?,"DEFINITION: An encoder is a neural network that maps input features to output labels.
+PURPOSE: Represent the input data as a sequence of values.
+EXAMPLE: An encoder can map a 2D image to a 3D label.",True,True,True,True,54
+QKVO r16,models/lora_qkvo_r16,What is a decoder in a transformer?,"DEFINITION: A decoder is a layer in a transformer that processes input data.
+PURPOSE: Determine the next state in a sequence.
+EXAMPLE: A decoder can determine the next state in a sequence of sequential training.",True,True,True,True,49
+QKVO r16,models/lora_qkvo_r16,What is knowledge distillation?,"DEFINITION: Knowledge distillation is a process that reduces a set of rules to a single rule.
+PURPOSE: Reduce a set of rules to a single rule.
+EXAMPLE: A knowledge distillation process can reduce a set of recipes to a single recipe.",True,True,True,True,55
+QKVO r16,models/lora_qkvo_r16,What is model pruning?,"DEFINITION: Model pruning is a process used to reduce the number of parameters in a model.
+PURPOSE: Reduce the number of parameters by minimizing a loss function.
+EXAMPLE: A model pruning can be used to reduce the number of parameters in a neural network.",True,True,True,True,58
+QKVO r16,models/lora_qkvo_r16,What is zero-shot learning?,"DEFINITION: Zero-shot learning is a type of learning that allows a model to learn from a small set of examples.
+PURPOSE: Learn from a small set of inputs without any prior knowledge.
+EXAMPLE: A neural network can learn to recognize patterns in images without prior training.",True,True,True,True,62
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is a confusion matrix?,"DEFINITION: A confusion matrix is a matrix used to measure the performance of a classification model.
+PURPOSE: Represent the performance of a classification model on unseen data.
+EXAMPLE: A confusion matrix can be used to evaluate a classification model's performance.",True,True,True,True,55
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is precision in machine learning?,"DEFINITION: Precision is the proportion of correctly predicted examples that are actually true.
+PURPOSE: Measure the precision of a model's predictions.
+EXAMPLE: A model with high precision can be more reliable.",True,True,True,True,46
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is recall in machine learning?,"DEFINITION: Recall is the proportion of correctly predicted examples that are actually present in a dataset.
+PURPOSE: Measure the accuracy of a model's predictions.
+EXAMPLE: Recall can be used to evaluate a model's performance.",True,True,True,True,50
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is an F1 score?,"DEFINITION: An F1 score is a measure of precision and recall relative to a maximum possible score.
+PURPOSE: Quantify the precision and recall of a classification model.
+EXAMPLE: A model with a high F1 score is more reliable than one with a lower score.",True,True,True,True,61
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is cross-validation?,"DEFINITION: Cross-validation is a method for evaluating the performance of a model on unseen data.
+PURPOSE: Allow training and validation to compare model performance.
+EXAMPLE: A classification model can be trained using cross-validation with different subsets of test data.",True,True,True,True,57
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is a decision tree?,"DEFINITION: A decision tree is a machine learning model that learns a learned representation of a problem and then uses that representation to make predictions.
+PURPOSE: Represent complex patterns in a dataset and train a model on those patterns.
+EXAMPLE: A classification model can use a decision tree to classify images.",True,True,True,True,65
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is clustering?,"DEFINITION: Clustering is a method for grouping similar data points into clusters.
+PURPOSE: Identify patterns and relationships within a dataset.
+EXAMPLE: A clustering algorithm can group similar customer information.",True,True,True,True,44
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is dimensionality reduction?,"DEFINITION: Dimensionality reduction is the process of reducing a large number of data points into smaller, more manageable subsets.
+PURPOSE: Reduce the number of features used in a model or dataset.
+EXAMPLE: Using fewer features can reduce computational resources and improve model performance.",True,True,True,True,60
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is a learning curve?,"DEFINITION: A learning curve is a graphical representation of how a model learns from examples.
+PURPOSE: Describe how a model learns from a sequence of examples.
+EXAMPLE: A learning curve can show how a model learns from a sequence of images and text.",True,True,True,True,57
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is gradient clipping?,"DEFINITION: Gradient clipping is a technique that prevents gradients from becoming too large during training.
+PURPOSE: Prevent gradients from becoming too large during training and prevent gradients from becoming too large during computation.
+EXAMPLE: Gradient clipping can prevent gradients from becoming too large during computation.",True,True,True,True,59
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is gradient accumulation?,"DEFINITION: Gradient accumulation is the process of computing the gradient of a loss function with respect to a model's parameters.
+PURPOSE: Reduce the gradient's magnitude and improve model performance.
+EXAMPLE: Training a neural network with a loss gradient can reduce its gradient magnitude.",True,True,True,True,59
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is a scheduler in machine learning training?,"DEFINITION: A scheduler is a program that schedules a model's training parameters during training.
+PURPOSE: Control the training process and provide feedback to the model.
+EXAMPLE: A batch size can be set to a scheduler to schedule training batches.",True,True,True,True,54
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is perplexity in a language model?,"DEFINITION: Perplexity is the number of different possible answers that a model can generate.
+PURPOSE: Measure the difficulty of a task.
+EXAMPLE: A model can generate a large number of possible answers with a high-perplexity task.",True,True,True,True,56
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is beam search?,"DEFINITION: Beam search is a search algorithm that uses beam-based beam-matching to find documents that are relevant to a query.
+PURPOSE: Identify documents that are relevant to a query and provide relevant documents to the search engine.
+EXAMPLE: A search engine can use beam-based beam-matching to find documents that are relevant to a query.",True,True,True,True,76
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is top-k sampling?,"DEFINITION: Top-k sampling is a technique for selecting k most frequent elements from a dataset.
+PURPOSE: Reduce the number of samples required to train a model.
+EXAMPLE: A model can be trained using fewer samples than using a single-element dataset.",True,True,True,True,58
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is top-p sampling?,"DEFINITION: Top-p sampling is a sampling method that selects the most frequent token in a token set.
+PURPOSE: Reduce the number of tokens that are not important to the model.
+EXAMPLE: Tokenization can be sampled using top-p sampling.",True,True,True,True,57
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is positional encoding?,"DEFINITION: Positional encoding is a type of encoding where each token is represented as a sequence of one or more tokens that are typically placed in a specific order.
+PURPOSE: Provide a more flexible way to represent tokens than concatenated tokens.
+EXAMPLE: A token can be placed in a sequence of three tokens, such as ""a"" followed by ""b"" and """,True,True,True,True,80
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is a residual connection?,"DEFINITION: A residual connection is a connection between a model's output and a target value that is not used to predict the model's output.
+PURPOSE: Measure the model's performance or error.
+EXAMPLE: A model can use a residual connection to evaluate its performance.",True,True,True,True,60
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is layer normalization?,"DEFINITION: Layer normalization is a technique that normalizes the weights of a neural network during training.
+PURPOSE: Reduce the effect of vanishing gradients and improve convergence.
+EXAMPLE: Training a neural network with a loss function that performs vanishing gradients can help improve its performance.",True,True,True,True,59
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is a feed-forward network?,"DEFINITION: A feed-forward network is a neural network that processes information in a series of interconnected layers.
+PURPOSE: Represent and transmit information through a series of interconnected nodes.
+EXAMPLE: A neural network can process images and text in a feed-forward manner.",True,True,True,True,59
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is an encoder in a transformer?,"DEFINITION: An encoder is a function that maps input tokens into output tokens.
+PURPOSE: Transform the language into a sequence of tokens.
+EXAMPLE: A transformer can use an encoder to transform tokens into words.",True,True,True,True,48
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is a decoder in a transformer?,"DEFINITION: A decoder is a layer that processes output from a transformer.
+PURPOSE: Translate the output of a transformer into a language model.
+EXAMPLE: A transformer can train a decoder to produce a sequence of tokens.",True,True,True,True,51
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is knowledge distillation?,"DEFINITION: Knowledge distillation is a technique for reducing the complexity of a problem by reducing the number of possible solutions.
+PURPOSE: Reduce the number of possible solutions and improve the performance of a model.
+EXAMPLE: A neural network can be trained using reduced training data.",True,True,True,True,59
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is model pruning?,"DEFINITION: Model pruning is the process of removing unnecessary features or parameters during training to improve model performance.
+PURPOSE: Reduce overfitting and improve generalization.
+EXAMPLE: Regularization can prune weights during training.",True,True,True,True,47
+QKVO r16 training set 2,models/lora_qkvo_r16_training_set2,What is zero-shot learning?,"DEFINITION: Zero-shot learning is a type of learning where a model learns from a sequence of examples rather than a singleton model.
+PURPOSE: Allow a model to learn from a limited number of examples.
+EXAMPLE: A neural network can learn from a single example rather than a large training set.",True,True,True,True,67
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is a confusion matrix?,"DEFINITION: A confusion matrix is a matrix used to measure the performance of multiple classification models.
+PURPOSE: Represent the performance of multiple classification models as a numerical value.
+EXAMPLE: A confusion matrix can be used to compare the performance of multiple classification models.",True,True,True,True,57
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is precision in machine learning?,"DEFINITION: Precision is the proportion of correctly predicted examples that are actually used in a model.
+PURPOSE: Measure the accuracy of a model's predictions.
+EXAMPLE: A model with high precision can be used more frequently.",True,True,True,True,50
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is recall in machine learning?,"DEFINITION: Recall is the proportion of correctly predicted examples that are actually present in the target dataset.
+PURPOSE: Measure the accuracy of a model's predictions.
+EXAMPLE: Recall can be evaluated using a test set.",True,True,True,True,49
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is an F1 score?,"DEFINITION: An F1 score is a measure of precision and recall relative to the sum of precision and recall.
+PURPOSE: Quantify the precision and recall of a classification model.
+EXAMPLE: A model with a high F1 score is more reliable than one with a low F1 score.",True,True,True,True,65
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is cross-validation?,"DEFINITION: Cross-validation is a method for evaluating the performance of a model on unseen data.
+PURPOSE: Allow training and validation to compare model performance on different subsets of data.
+EXAMPLE: GridSearchCV and cross-validation can compare model performance on different subsets of training data.",True,True,True,True,63
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is a decision tree?,"DEFINITION: A decision tree is a machine learning model that learns a learned representation of a problem and uses it to make predictions.
+PURPOSE: Represent complex patterns in data and use them to make decisions.
+EXAMPLE: A classification model can use a decision tree to classify images.",True,True,True,True,61
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is clustering?,"DEFINITION: Clustering is a machine learning technique that groups similar data points into clusters.
+PURPOSE: Identify patterns, structures, or relationships in large datasets.
+EXAMPLE: A clustering algorithm can group images into groups based on their similarity.",True,True,True,True,53
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is dimensionality reduction?,"DEFINITION: Dimensionality reduction is the process of reducing the number of parameters in a model while preserving its representation.
+PURPOSE: Reduce the number of parameters that need to be learned during training.
+EXAMPLE: Reducing the number of parameters in a neural network can improve its performance.",True,True,True,True,62
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is a learning curve?,"DEFINITION: A learning curve is a graphical representation of how a model learns from examples.
+PURPOSE: Show how a model's performance changes as it learns from new data.
+EXAMPLE: A model can learn to classify images with a small training batch.",True,True,True,True,56
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is gradient clipping?,"DEFINITION: Gradient clipping is a technique that prevents gradients from propagating too far away from a local minima.
+PURPOSE: Prevent gradients from becoming too large and potentially affecting the model's performance.
+EXAMPLE: A model can be trained with gradients that are too far away from the local minimum.",True,True,True,True,64
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is gradient accumulation?,"DEFINITION: Gradient accumulation is the process of computing gradients using a model's gradients.
+PURPOSE: Reduce the loss and improve the model's performance.
+EXAMPLE: Training can be slowed by gradients that reduce the loss.",True,True,True,True,49
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is a scheduler in machine learning training?,"DEFINITION: A scheduler is a model-specific environment that can be used to adjust model parameters during training.
+PURPOSE: Provide a flexible way to fine-tune model parameters during training.
+EXAMPLE: A model can be trained using a scheduler that updates its parameters during training.",True,True,True,True,61
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is perplexity in a language model?,"DEFINITION: Perplexity is the number of possible responses that can be generated by a model.
+PURPOSE: Measure the difficulty of a task or language model.
+EXAMPLE: A language model can generate a large number of possible responses with a small number of possible answers.",True,True,True,True,60
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is beam search?,"DEFINITION: Beam search is a method for finding a subset of objects from a large number of candidate objects.
+PURPOSE: Reduce the number of candidate objects and improve search efficiency.
+EXAMPLE: A search can use beam search to find a subset of objects that are similar to the original query.",True,True,True,True,64
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is top-k sampling?,"DEFINITION: Top-k sampling is a technique that selects k most frequent tokens from a training set before the remaining tokens are used.
+PURPOSE: Reduce the number of tokens used during training and improve generalization.
+EXAMPLE: A model can use top-k tokens to reduce the number of tokens used during training and improve generalization.",True,True,True,True,71
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is top-p sampling?,"DEFINITION: Top-p sampling is a sampling method that selects the most frequent token in a token set.
+PURPOSE: Reduce the number of tokens that need to be sampled.
+EXAMPLE: A token can be sampled more frequently than a token that is less frequent.",True,True,True,True,59
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is positional encoding?,"DEFINITION: Positional encoding is a type of encoding where each token is represented by a specific position in the token sequence.
+PURPOSE: Reduce the number of tokens required to represent a token.
+EXAMPLE: A token can be represented by a single position in a sequence.",True,True,True,True,60
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is a residual connection?,"DEFINITION: A residual connection is a connection between a model's output and its training data that is not used for prediction.
+PURPOSE: Measure how well a model generalizes to unseen data.
+EXAMPLE: A model can use a residual connection to evaluate its ability to predict a target value.",True,True,True,True,64
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is layer normalization?,"DEFINITION: Layer normalization is a technique that normalizes the activations of all neurons in a layer before computation.
+PURPOSE: Reduce the effect of neural network gradients and improve model performance.
+EXAMPLE: Batch normalization can normalize activations before batch normalization.",True,True,True,True,56
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is a feed-forward network?,"DEFINITION: A feed-forward network is a neural network that processes information using a series of interconnected nodes.
+PURPOSE: Represent information as a sequence of tokens or tokens combined together.
+EXAMPLE: A neural network can process a sequence of words using tokens.",True,True,True,True,57
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is an encoder in a transformer?,"DEFINITION: An encoder is a model that maps input tokens into a numerical representation.
+PURPOSE: Convert tokens into numerical values that can be passed to other models.
+EXAMPLE: A transformer can use an encoder to transform tokens into numerical representations.",True,True,True,True,54
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is a decoder in a transformer?,"DEFINITION: A decoder is a model that processes the output of a transformer using learned parameters.
+PURPOSE: Provide a model with the output of a transformer.
+EXAMPLE: A transformer can be used as a decoder in a model.",True,True,True,True,52
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is knowledge distillation?,"DEFINITION: Knowledge distillation is a method for reducing a large number of uncertain or unlabeled data points into a smaller set of more meaningful information.
+PURPOSE: Reduce the number of parameters and training iterations required.
+EXAMPLE: A model can be trained using a smaller set of training examples.",True,True,True,True,63
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is model pruning?,"DEFINITION: Model pruning is the process of removing unnecessary training examples or parameters during training.
+PURPOSE: Reduce overfitting and improve generalization.
+EXAMPLE: Random Forest can prune its tree model during training.",True,True,True,True,46
+QKVO + MLP r16 training set 2,models/lora_qkvo_mlp_r16_training_set2,What is zero-shot learning?,"DEFINITION: Zero-shot learning is a type of learning where a model learns from examples that are not its own parameters.
+PURPOSE: Allow a model to learn from its own training data without overfitting.
+EXAMPLE: A neural network can learn to recognize images without its own training data.",True,True,True,True,64
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is a confusion matrix?,"DEFINITION: A confusion matrix is a matrix used to measure the performance of multiple classification models.
+PURPOSE: Provide a common metric for evaluating model performance.
+EXAMPLE: A confusion matrix can be used to compare the performance of multiple classification models.",True,True,True,True,54
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is precision in machine learning?,"DEFINITION: Precision is the proportion of correctly predicted examples that are actually used in a model.
+PURPOSE: Measure the accuracy of a model's predictions.
+EXAMPLE: A model with high precision can be used more frequently.",True,True,True,True,50
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is recall in machine learning?,"DEFINITION: Recall is the proportion of correctly predicted examples that are actually present in the model.
+PURPOSE: Measure the model's ability to recall relevant information.
+EXAMPLE: A model can have high recall but low precision.",True,True,True,True,50
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is an F1 score?,"DEFINITION: An F1 score is a measure of precision and recall relative to a predefined threshold.
+PURPOSE: Quantify the precision and recall of a classification model.
+EXAMPLE: A model with a high F1 score can be considered more reliable.",True,True,True,True,56
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is cross-validation?,"DEFINITION: Cross-validation is a method for evaluating the performance of a model on unseen data.
+PURPOSE: Allow training and validation to compare model performance on different subsets of data.
+EXAMPLE: A classification model can be evaluated using test examples from different training and validation sets.",True,True,True,True,61
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is a decision tree?,"DEFINITION: A decision tree is a machine learning model that learns a learned representation of a problem and then uses that representation to make predictions.
+PURPOSE: Estimate a model's performance on unseen data.
+EXAMPLE: A classifier can learn to classify images into different categories.",True,True,True,True,60
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is clustering?,"DEFINITION: Clustering is a machine learning technique that groups similar data points into clusters.
+PURPOSE: Identify patterns, relationships, or structures in large datasets.
+EXAMPLE: A clustering algorithm can group images into groups based on their similarity.",True,True,True,True,53
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is dimensionality reduction?,"DEFINITION: Dimensionality reduction is the process of reducing the number of parameters in a model while preserving most of its training examples.
+PURPOSE: Reduce the number of parameters that need to be learned during training.
+EXAMPLE: A neural network can be reduced to a smaller number of trainable parameters.",True,True,True,True,66
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is a learning curve?,"DEFINITION: A learning curve is a graphical representation of a model's performance as it learns from examples.
+PURPOSE: Show how a model changes its parameters during training.
+EXAMPLE: A model can learn to classify images with a learning curve similar to a human's.",True,True,True,True,59
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is gradient clipping?,"DEFINITION: Gradient clipping is a technique that prevents gradients from propagating too far away from a model's parameters.
+PURPOSE: Prevent gradients from becoming too large and potentially affecting model performance.
+EXAMPLE: A model can be trained with gradients that are too far away from its parameters.",True,True,True,True,61
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is gradient accumulation?,"DEFINITION: Gradient accumulation is the process of computing gradients using a model's gradients.
+PURPOSE: Reduce gradients and improve model performance.
+EXAMPLE: Training a neural network can use gradient accumulation to update weights.",True,True,True,True,47
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is a scheduler in machine learning training?,"DEFINITION: A scheduler is a model-adaptive mechanism that schedules training updates on a model's performance.
+PURPOSE: Provide a mechanism for training a model to achieve a desired output.
+EXAMPLE: A model can be trained using a scheduler that updates its loss using a batch size and batch size-specific loss function.",True,True,True,True,69
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is perplexity in a language model?,"DEFINITION: Perplexity is the number of possible responses that can be generated by a model.
+PURPOSE: Measure the difficulty of a task or language model.
+EXAMPLE: A language model can generate a large number of possible responses with a small number of possible answers.",True,True,True,True,60
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is beam search?,"DEFINITION: Beam search is a method for finding a subset of documents that are relevant to a query.
+PURPOSE: Reduce the number of documents required to answer a query.
+EXAMPLE: A search engine can use beam search to retrieve documents that are relevant to a search query.",True,True,True,True,61
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is top-k sampling?,"DEFINITION: Top-k sampling is a technique that selects k most frequent tokens from a training set before the remaining tokens are used.
+PURPOSE: Reduce the number of tokens used during training and improve generalization.
+EXAMPLE: A model can use top-k tokens to train on a subset of the training data.",True,True,True,True,68
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is top-p sampling?,"DEFINITION: Top-p sampling is a sampling method that selects the most frequent token in a token set.
+PURPOSE: Reduce the number of tokens that need to be sampled.
+EXAMPLE: A token can be sampled using top-p sampling if it is the most frequent token in the token set.",True,True,True,True,66
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is positional encoding?,"DEFINITION: Positional encoding is a type of encoding where each token is represented by a specific position in the token sequence.
+PURPOSE: Reduce the number of tokens required to represent a token.
+EXAMPLE: A token can be represented by a single position in a sequence.",True,True,True,True,60
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is a residual connection?,"DEFINITION: A residual connection is a connection between a model's output and its previous output that is not used to improve its model's performance.
+PURPOSE: Measure how well a model can learn from its training.
+EXAMPLE: A model can learn a residual connection between its output and its previous output without using it to improve its model's accuracy.",True,True,True,True,75
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is layer normalization?,"DEFINITION: Layer normalization is a technique that normalizes the activations of all neurons in a layer before computation.
+PURPOSE: Reduce the effect of neural network gradients and improve model performance.
+EXAMPLE: Batch normalization can be used as a layer normalization step.",True,True,True,True,57
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is a feed-forward network?,"DEFINITION: A feed-forward network is a neural network that processes information using a series of interconnected nodes called attention.
+PURPOSE: Represent information as a sequence of tokens or tokens combined together.
+EXAMPLE: A neural network can process a sequence of words using attention.",True,True,True,True,59
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is an encoder in a transformer?,"DEFINITION: An encoder is a neural network unit that transforms input into a numerical representation.
+PURPOSE: Represent sequences as numerical values.
+EXAMPLE: A transformer can use an encoder to transform tokens into tokens.",True,True,True,True,47
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is a decoder in a transformer?,"DEFINITION: A decoder is a model that processes the output of a transformer using attention, attention weights, and other learned parameters.
+PURPOSE: Provide a model with the information it needs to produce a model-specific output.
+EXAMPLE: A transformer can use attention to produce a model-specific output.",True,True,True,True,66
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is knowledge distillation?,"DEFINITION: Knowledge distillation is a method for reducing a large number of uncertain or unlabeled data points into a smaller set of more meaningful information.
+PURPOSE: Reduce the number of parameters and training iterations required to train a model.
+EXAMPLE: A model can be reduced to a smaller set of parameters using knowledge distillation.",True,True,True,True,69
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is model pruning?,"DEFINITION: Model pruning is the process of removing unnecessary or redundant training data before a model is trained.
+PURPOSE: Reduce training time, improve generalization, and prevent overfitting.
+EXAMPLE: A model can be pruned after a certain number of training epochs.",True,True,True,True,57
+QKVO + MLP r16 100 epochs,models/lora_qkvo_mlp_r16_100epochs,What is zero-shot learning?,"DEFINITION: Zero-shot learning is a type of learning where a model learns from examples that are not its own parameters.
+PURPOSE: Allow a model to learn from its own training data without overfitting.
+EXAMPLE: A neural network can learn to recognize images without its own training data.",True,True,True,True,64
